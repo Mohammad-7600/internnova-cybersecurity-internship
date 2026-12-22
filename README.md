@@ -12,6 +12,8 @@
 | Week 2 | Network Basics & Security | 21 Dec 2026 | [PDF](Week-02-Network-Basics-Security.pdf) • [DOCX](Week-02-Network-Basics-Security.docx) |
 | Week 3 | Malware, Phishing & Security Awareness | 28 Dec 2026 | [PDF](Week-03-Malware-Phishing-Security-Awareness.pdf) • [DOCX](Week-03-Malware-Phishing-Security-Awareness.docx) |
 | Week 4 | Vulnerability Assessment & Penetration Testing Basics | 03 Jan 2027 | [PDF](Week-04-VAPT-Basics.pdf) • [DOCX](Week-04-VAPT-Basics.docx) • [Script](local_header_audit.py) |
+| **Week 5** | Web Application Security Assessment & Defensive Analysis (`testasp.vulnweb.com`) | Blue Team Recon, Nmap Service Discovery, HTTP Header & Cookie Audit, Risk Prioritization | [PDF Report](./Week-05-Web-Security-Assessment.pdf) \| [Word Report](./Week-05-Web-Security-Assessment.docx) | Completed |
+
 
 ## Key Topics Covered
 - Cyber Security Fundamentals, CIA Triad, and Common Threats (Malware, Virus, Ransomware, Phishing, Spyware)
