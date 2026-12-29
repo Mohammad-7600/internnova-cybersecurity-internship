@@ -4,11 +4,13 @@
 
 **Defensive Security • Detection Engineering • SOC Automation • VAPT Basics**
 
-[https://img.shields.io/badge/InternNova-Cyber_Security-0f172a?style=for-the-badge&logo=hackthebox&logoColor=22d3ee]
-[https://img.shields.io/badge/Batch-9_(6--Week_Track]-1e3a8a?style=for-the-badge)
-[https://img.shields.io/badge/Progress-6%2F6_Weeks_Completed-16a34a?style=for-the-badge]
-[https://img.shields.io/badge/Stack-Kali_Linux_%7C_Python_3_%7C_React_TS-7c3aed?style=for-the-badge]
-[https://img.shields.io/badge/Tools-100%25_Free_%26_Open--Source-0284c7?style=for-the-badge]
+<p>
+  <img src="https://img.shields.io/badge/InternNova-Cyber_Security-0f172a?style=for-the-badge&logo=hackthebox&logoColor=22d3ee" alt="InternNova Cyber Security" />
+  <img src="https://img.shields.io/badge/Batch-9_(6--Week_Track)-1e3a8a?style=for-the-badge" alt="Batch 9" />
+  <img src="https://img.shields.io/badge/Progress-6%2F6_Weeks_Completed-16a34a?style=for-the-badge" alt="Completed" />
+  <img src="https://img.shields.io/badge/Stack-Kali_Linux_%7C_Python_3_%7C_React_TS-7c3aed?style=for-the-badge" alt="Stack" />
+  <img src="https://img.shields.io/badge/Tools-100%25_Free_%26_Open--Source-0284c7?style=for-the-badge" alt="Free Tools" />
+</p>
 
 </div>
 
@@ -21,9 +23,17 @@
 
 ## 🔗 Quick Repository Links
 
-[[https://img.shields.io/badge/📁_Main_Portfolio-Weeks_1–6-0f172a?style=flat-square&logo=github]](https://github.com/Mohammad-7600/internnova-cybersecurity-internship)
-[[https://img.shields.io/badge/🚀_Meridian_Desk-Final_Project_(Clean]-16a34a?style=flat-square&logo=github)](https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project)
-[[https://img.shields.io/badge/📦_Meridian_Desk-Week6_Repo-2563eb?style=flat-square&logo=github]](https://github.com/Mohammad-7600/Week6_Meridian_Desk)
+<p>
+  <a href="https://github.com/Mohammad-7600/internnova-cybersecurity-internship">
+    <img src="https://img.shields.io/badge/Main_Portfolio-Weeks_1--6-0f172a?style=for-the-badge&logo=github" alt="Main Portfolio" />
+  </a>
+  <a href="https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project">
+    <img src="https://img.shields.io/badge/Meridian_Desk-Final_Project_(Clean)-16a34a?style=for-the-badge&logo=github" alt="Meridian Desk Final" />
+  </a>
+  <a href="https://github.com/Mohammad-7600/Week6_Meridian_Desk">
+    <img src="https://img.shields.io/badge/Meridian_Desk-Week6_Repo-2563eb?style=for-the-badge&logo=github" alt="Week6 Meridian Desk" />
+  </a>
+</p>
 
 ---
 
@@ -31,23 +41,25 @@
 
 | Week | Focus Area | Key Deliverables | Status |
 | :---: | :--- | :--- | :---: |
-| **Week 1** | Cyber Security Fundamentals | CIA Triad, Threat Landscape & Defensive Controls Report (`PDF` / `DOCX`) | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
-| **Week 2** | Network Basics & Security | OSI/TCP-IP, Ports, Protocols & Network Hardening Report (`PDF` / `DOCX`) | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
-| **Week 3** | Malware, Phishing & Awareness | Threat Analysis, Phishing Triage & Security Awareness Report (`PDF` / `DOCX`) | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
-| **Week 4** | VAPT Basics (Defensive) | VAPT Methodology Report (`PDF` / `DOCX`) + `local_header_audit.py` | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
-| **Week 5** | Web App Security Assessment | Defensive Assessment of `testasp.vulnweb.com` with Nmap, `curl` & DevTools Evidence (`PDF` / `DOCX`) | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
-| **Week 6** | Capstone — Meridian Desk & Defensive Suite | **Meridian Desk** SOC Platform ([Final Clean Repo](https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project) · [Week6 Repo](https://github.com/Mohammad-7600/Week6_Meridian_Desk)) + Reports (`PDF` / `DOCX`) | [https://img.shields.io/badge/Completed-16a34a?style=flat-square] |
+| **Week 1** | Cyber Security Fundamentals | CIA Triad, Threat Landscape & Defensive Controls Report (`PDF` / `DOCX`) | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
+| **Week 2** | Network Basics & Security | OSI/TCP-IP, Ports, Protocols & Network Hardening Report (`PDF` / `DOCX`) | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
+| **Week 3** | Malware, Phishing & Awareness | Threat Analysis, Phishing Triage & Security Awareness Report (`PDF` / `DOCX`) | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
+| **Week 4** | VAPT Basics (Defensive) | VAPT Methodology Report (`PDF` / `DOCX`) + `local_header_audit.py` | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
+| **Week 5** | Web App Security Assessment | Defensive Assessment of `testasp.vulnweb.com` with Nmap, `curl` & DevTools Evidence (`PDF` / `DOCX`) | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
+| **Week 6** | Capstone — Meridian Desk & Defensive Suite | **Meridian Desk** SOC Platform ([Final Clean Repo](https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project) · [Week6 Repo](https://github.com/Mohammad-7600/Week6_Meridian_Desk)) + Reports (`PDF` / `DOCX`) | <img src="https://img.shields.io/badge/Completed-16a34a?style=flat-square" alt="Completed" /> |
 
 ---
 
 ## 🚀 Week 6 Featured Capstone — Meridian Desk (Projects #11 & #12)
 
-[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white]
-[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
-[https://img.shields.io/badge/MITRE_ATT%26CK-14_Rules-dc2626?style=flat-square]
-[https://img.shields.io/badge/Attack_Lab-15%2F15_Caught-16a34a?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-14_Rules-dc2626?style=flat-square" alt="MITRE 14 Rules" />
+  <img src="https://img.shields.io/badge/Attack_Lab-15%2F15_Caught-16a34a?style=flat-square" alt="15 of 15 Caught" />
+</p>
 
 > An enterprise-style, browser-based **Detection Engineering SOC Platform with a Purple-Team Attack Lab**, built using 100% free open-source tools and synthetic RFC 5737 TEST-NET telemetry.
 
