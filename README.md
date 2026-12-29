@@ -17,7 +17,8 @@
 | **Week 3** | Malware, Phishing & Awareness | Threat Analysis, Phishing Triage & Security Awareness Report (PDF / DOCX) | Completed |
 | **Week 4** | VAPT Basics (Defensive) | VAPT Methodology Report (PDF / DOCX) + `local_header_audit.py` | Completed |
 | **Week 5** | Web Application Security Assessment | Defensive Assessment of `testasp.vulnweb.com` with Nmap, `curl`, & DevTools Evidence (PDF / DOCX) | Completed |
-| **Week 6** | Capstone — Meridian Desk & Defensive Projects | **Meridian Desk** SOC Platform ([Dedicated Repo](https://github.com/Mohammad-7600/Week6_Meridian_Desk)) + Python Defensive Tools & Lab Kits | Completed |
+| **Week 6** | Capstone — Meridian Desk & Defensive Projects | **Meridian Desk** SOC Platform ([Dedicated Repo](https://github.com/Mohammad-7600/Week6_Meridian_Desk)(https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
+)) + Python Defensive Tools & Lab Kits | Completed |
 
 ---
 
