@@ -32,9 +32,10 @@
   - **Bastion night (`CASE-15F3D8`):** 36 events → 8 alerts → 1 correlated Critical case
   - **Purple-Team Attack Lab:** **15 / 15** synthetic techniques caught (`assert.deepEqual` verified)
   - **Quiet Monday (True Negative):** **0** alerts, **0** cases
-- **Reports (inside `Week6_Meridian_Desk/docs/`):**
-  - `Week6_Meridian_Desk_100Marks_Final.pdf` (Full 10-page Technical Report with UI Screenshots)
+  - **Reports (uploaded in this repository):**
+  - `Week-06-Meridian-Desk-100Marks-Final.pdf` / `.docx` (Full Technical Report with UI Screenshots)
   - `Week-06-Meridian-Desk-One-Page-Report.pdf` / `.docx` (One-Page Project Report)
+
 
 ---
 
