@@ -17,14 +17,15 @@
 | **Week 3** | Malware, Phishing & Awareness | Threat Analysis, Phishing Triage & Security Awareness Report (PDF / DOCX) | Completed |
 | **Week 4** | VAPT Basics (Defensive) | VAPT Methodology Report (PDF / DOCX) + `local_header_audit.py` | Completed |
 | **Week 5** | Web Application Security Assessment | Defensive Assessment of `testasp.vulnweb.com` with Nmap, `curl`, & DevTools Evidence (PDF / DOCX) | Completed |
-| **Week 6** | Capstone — Meridian Desk & Defensive Projects | **Meridian Desk** SOC Platform ([Dedicated Repo](https://github.com/Mohammad-7600/Week6_Meridian_Desk)(https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
+| **Week 6** | Capstone — Meridian Desk & Defensive Projects | **Meridian Desk** SOC Platform Dedicated Repo(https://github.com/Mohammad-7600/Week6_Meridian_Desk)(https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
 )) + Python Defensive Tools & Lab Kits | Completed |
 
 ---
 
 ## Week 6 Featured Capstone — Meridian Desk (Projects #11 & #12)
 
-- **Dedicated Repository:** [https://github.com/Mohammad-7600/Week6_Meridian_Desk](https://github.com/Mohammad-7600/Week6_Meridian_Desk)
+- **Dedicated Repository:** [https://github.com/Mohammad-7600/Week6_Meridian_Desk](https://github.com/Mohammad-7600/Week6_Meridian_Desk)(https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
+)
 - **What It Is:** Enterprise-style, browser-based **Detection Engineering SOC Platform with Purple-Team Attack Lab** built using 100% free tools and synthetic RFC 5737 TEST-NET telemetry.
 - **Tech Stack:** React, TypeScript, Vite, TanStack Router, Tailwind CSS, Zustand, `node:test`.
 - **Verified Results:**
@@ -65,4 +66,5 @@ All Python tools below run **100% offline with zero external `pip` dependencies*
 
 ## Repositories
 - **Internship Portfolio (Weeks 1–6):** [internnova-cybersecurity-internship](https://github.com/Mohammad-7600/internnova-cybersecurity-internship)
-- **Meridian Desk Capstone (Week 6):** [Week6_Meridian_Desk](https://github.com/Mohammad-7600/Week6_Meridian_Desk)
+- **Meridian Desk Capstone (Week 6):** [Week6_Meridian_Desk](https://github.com/Mohammad-7600/Week6_Meridian_Desk) (https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
+)
